@@ -1,27 +1,28 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:111827,45:4C1D95,100:BE185D&text=YUG%20PATEL&fontColor=F8FAFC&fontSize=58&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%20APPLICATIONS&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Yug Patel profile header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:101827,50:334155,100:0E7490&text=YUG%20PATEL&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20APPLICATIONS&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Yug Patel profile banner"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=C4B5FD&center=true&vCenter=true&width=780&lines=Building+AI-Powered+Applications;Exploring+RAG+%26+LLM+Workflows;Developing+Full-Stack+Solutions;Working+with+Computer+Vision+%26+OCR;Turning+Ideas+Into+Practical+Software" alt="Animated developer introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Building+Practical+AI+Applications;Developing+Full-Stack+Solutions;Exploring+RAG+and+LLM+Workflows;Working+with+Computer+Vision+and+OCR;Learning+by+Building+Real+Projects" alt="Animated introduction"/>
 
-<br/>
+<br/><br/>
+
 <a href="https://github.com/YugPatel710">
-  <img src="https://img.shields.io/badge/GitHub-YugPatel710-312E81?style=for-the-badge&logo=github&logoColor=E9D5FF" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-YugPatel710-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/yug-patel-056558317/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+<img src="https://img.shields.io/badge/Location-Vadodara%2C%20India-0E7490?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
 
-<img src="https://img.shields.io/badge/Location-Vadodara%2C%20India-9D174D?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+<br/><br/>
 
-<br/>
-
-<img src="https://img.shields.io/badge/AI%20APPLICATIONS-312E81?style=flat-square"/>
-<img src="https://img.shields.io/badge/FULL%20STACK-6D28D9?style=flat-square"/>
-<img src="https://img.shields.io/badge/RAG%20%26%20LLMs-7E22CE?style=flat-square"/>
-<img src="https://img.shields.io/badge/COMPUTER%20VISION-9D174D?style=flat-square"/>
+<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-164E63?style=flat-square" alt="Artificial Intelligence"/>
+<img src="https://img.shields.io/badge/FULL%20STACK-1D4ED8?style=flat-square" alt="Full Stack"/>
+<img src="https://img.shields.io/badge/RAG%20%26%20LLMs-6D28D9?style=flat-square" alt="RAG and LLMs"/>
+<img src="https://img.shields.io/badge/COMPUTER%20VISION-0F766E?style=flat-square" alt="Computer Vision"/>
 
 </div>
 
@@ -31,16 +32,15 @@
 
 I'm **Yug Patel**, a Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning at **GSFC University**.
 
-I enjoy building full-stack applications that solve practical problems, especially where AI capabilities connect with backend systems and real user workflows.
+I enjoy developing practical software solutions by combining AI capabilities with full-stack engineering. My work includes research-paper analysis, AI-powered branding, educational applications, computer vision, OCR, and hardware integration.
 
-My project work includes RAG-based document analysis, LLM integrations, AI-assisted branding, computer vision, OCR, and RFID-based hardware integration.
-
-- 🎓 B.Tech Computer Science & Engineering (AI/ML) — GSFC University | 2023–2027
-- 💻 Full-stack development using React, JavaScript, Node.js, and Python
-- 🤖 Interested in RAG, LLMs, NLP, and Generative AI
-- 👁️ Hands-on project work involving computer vision and OCR
-- 🔌 Experience integrating REST APIs, webhooks, databases, and ESP32 hardware
-- 🎯 Interested in software development and AI application engineering opportunities
+- 🎓 **Education:** B.Tech Computer Science & Engineering (AI/ML), GSFC University
+- 📅 **Academic period:** 2023–2027
+- 💻 **Development:** React, JavaScript, Python, Node.js, and backend APIs
+- 🤖 **AI interests:** Generative AI, RAG, LLMs, NLP, and Machine Learning
+- 👁️ **Computer Vision:** YOLOv8, OpenCV, and OCR
+- 🔌 **Integration:** REST APIs, webhooks, databases, and ESP32
+- 🎯 **Career interests:** Software Development and AI Application Engineering
 
 ---
 
@@ -49,53 +49,55 @@ My project work includes RAG-based document analysis, LLM integrations, AI-assis
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css"/>
+<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css" alt="Python, Java, JavaScript, HTML and CSS"/>
 </p>
 
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,vite,nextjs"/>
+<img src="https://skillicons.dev/icons?i=react,vite,nextjs" alt="React, Vite and Next.js"/>
 </p>
 
-### Backend Development & APIs
+### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask" alt="Node.js, Express and Flask"/>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/REST%20APIs-312E81?style=for-the-badge&logo=fastapi&logoColor=C4B5FD"/>
-  <img src="https://img.shields.io/badge/Webhooks-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/REST%20APIs-164E63?style=for-the-badge" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/Webhooks-1D4ED8?style=for-the-badge" alt="Webhooks"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
 </p>
 
 ### AI, Machine Learning & Data
 
 <p>
-  <img src="https://img.shields.io/badge/RAG-312E81?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/NLP-7E22CE?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-5B21B6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Sentence%20Transformers-4C1D95?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/FAISS-9D174D?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/YOLOv8-6D28D9?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/OpenCV-312E81?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Tesseract%20OCR-7E22CE?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Google%20Gemini-5B21B6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Groq%20API-9D174D?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Generative%20AI-164E63?style=for-the-badge" alt="Generative AI"/>
+<img src="https://img.shields.io/badge/RAG-1D4ED8?style=for-the-badge" alt="RAG"/>
+<img src="https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge" alt="LLMs"/>
+<img src="https://img.shields.io/badge/NLP-0F766E?style=for-the-badge" alt="NLP"/>
+<img src="https://img.shields.io/badge/FAISS-334155?style=for-the-badge" alt="FAISS"/>
+<img src="https://img.shields.io/badge/Sentence%20Transformers-475569?style=for-the-badge" alt="Sentence Transformers"/>
+<img src="https://img.shields.io/badge/YOLOv8-164E63?style=for-the-badge" alt="YOLOv8"/>
+<img src="https://img.shields.io/badge/OpenCV-1D4ED8?style=for-the-badge" alt="OpenCV"/>
+<img src="https://img.shields.io/badge/Tesseract%20OCR-6D28D9?style=for-the-badge" alt="Tesseract OCR"/>
+<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
+<img src="https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge" alt="Groq API"/>
 </p>
 
 ### Databases & Developer Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,git,github,postman,vscode"/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,git,github,postman,vscode" alt="MongoDB, MySQL, SQLite, Git, GitHub, Postman and VS Code"/>
 </p>
 
 ### Hardware & Integration
 
 <p>
-  <img src="https://img.shields.io/badge/ESP32-312E81?style=for-the-badge&logo=espressif&logoColor=C4B5FD"/>
-  <img src="https://img.shields.io/badge/RFID%20MFRC522-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ESP32-164E63?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/>
+<img src="https://img.shields.io/badge/RFID%20MFRC522-1D4ED8?style=for-the-badge" alt="RFID MFRC522"/>
 </p>
 
 ---
@@ -106,49 +108,61 @@ My project work includes RAG-based document analysis, LLM integrations, AI-assis
 <tr>
 <td width="50%" valign="top">
 
-### 📄 PaperTrail
+<h3>📄 PaperTrail</h3>
 
-**AI Research Paper Analyzer & Research Assistant**
+<strong>AI Research Paper Analyzer & Research Assistant</strong>
 
-A RAG-based research assistant designed to help users analyse, question, compare, and explore research papers.
+A RAG-based research assistant for analysing, questioning, comparing, and exploring research papers.
 
-- PDF text extraction and document chunking
-- Sentence Transformer embeddings
-- FAISS-based semantic retrieval
-- Question answering with source-cited excerpts
-- Structured research-paper analysis
-- Two-paper comparison
-- Evidence-validated research-gap suggestions
-- Saved paper history and API tests
+<ul>
+<li>PDF text extraction and document chunking</li>
+<li>Sentence Transformer embeddings</li>
+<li>FAISS-based semantic retrieval</li>
+<li>Question answering with source-cited excerpts</li>
+<li>Structured research-paper analysis</li>
+<li>Two-paper comparison</li>
+<li>Evidence-validated research-gap suggestions</li>
+<li>Saved paper history and API tests</li>
+</ul>
 
-**Technologies**
+<strong>Technologies</strong>
 
 `React` `Vite` `Flask` `SQLite` `RAG` `FAISS` `Sentence Transformers` `Groq API`
 
-[![View Project](https://img.shields.io/badge/VIEW%20PROJECT-312E81?style=for-the-badge&logo=github)](https://github.com/YugPatel710/PaperTrail-AI-Research-Analyzer)
+<br/>
+
+<a href="https://github.com/YugPatel710/PaperTrail-AI-Research-Analyzer">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-164E63?style=for-the-badge&logo=github&logoColor=white" alt="View PaperTrail"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### ✨ BrandForgeAI
+<h3>✨ BrandForgeAI</h3>
 
-**AI-Powered Branding Platform**
+<strong>AI-Powered Branding Platform</strong>
 
-A full-stack branding application that helps users create brand identity elements through AI-assisted generation.
+A full-stack application for generating and managing brand identity elements using AI services.
 
-- Brand-name generation
-- Slogan and brand-description generation
-- AI logo generation
-- Colour-palette generation
-- JWT authentication
-- Saved brand management
-- Downloadable PDF brand kits
+<ul>
+<li>Brand-name generation</li>
+<li>Slogan and brand-description generation</li>
+<li>AI logo generation</li>
+<li>Colour-palette generation</li>
+<li>JWT authentication</li>
+<li>Saved brand management</li>
+<li>Downloadable PDF brand kits</li>
+</ul>
 
-**Technologies**
+<strong>Technologies</strong>
 
 `React` `Vite` `Node.js` `Express` `MongoDB` `Gemini API` `Pollinations AI` `JWT`
 
-[![View Project](https://img.shields.io/badge/VIEW%20PROJECT-6D28D9?style=for-the-badge&logo=github)](https://github.com/YugPatel710/BrandforgeAi)
+<br/>
+
+<a href="https://github.com/YugPatel710/BrandforgeAi">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="View BrandForgeAI"/>
+</a>
 
 </td>
 </tr>
@@ -156,46 +170,58 @@ A full-stack branding application that helps users create brand identity element
 <tr>
 <td width="50%" valign="top">
 
-### 📚 Smart Library Management System
+<h3>📚 Smart Library Management System</h3>
 
-**AI + Computer Vision + RFID**
+<strong>AI + Computer Vision + RFID</strong>
 
 A library-management project combining computer vision and embedded hardware to identify books and support shelf monitoring.
 
-- YOLO-based book detection
-- Book-spine image processing
-- OCR-based identification
-- Misplaced-book detection
-- ESP32 and MFRC522 RFID integration
-- Backend APIs and database lookup
+<ul>
+<li>YOLO-based book detection</li>
+<li>Book-spine image processing</li>
+<li>OCR-based identification</li>
+<li>Misplaced-book detection</li>
+<li>ESP32 and MFRC522 RFID integration</li>
+<li>Backend APIs and database lookup</li>
+</ul>
 
-**Technologies**
+<strong>Technologies</strong>
 
 `Python` `YOLOv8` `OpenCV` `OCR` `Flask` `Spring Boot` `MySQL` `ESP32`
 
-[![View Project](https://img.shields.io/badge/VIEW%20PROJECT-7E22CE?style=for-the-badge&logo=github)](https://github.com/YugPatel710/smart-library-management-system)
+<br/>
+
+<a href="https://github.com/YugPatel710/smart-library-management-system">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="View Smart Library"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🎓 Quality Education — Learning Gap Assistant
+<h3>🎓 Quality Education — Learning Gap Assistant</h3>
 
-**AI-Powered Educational Support**
+<strong>AI-Powered Educational Support</strong>
 
 An educational application designed to identify learning gaps and provide targeted learning support.
 
-- Subject-based learning input
-- Weak-topic identification
-- Personalised explanations
-- Targeted practice questions
-- Frontend and backend integration
-- AI-assisted learning workflow
+<ul>
+<li>Subject-based learning input</li>
+<li>Weak-topic identification</li>
+<li>Personalised explanations</li>
+<li>Targeted practice questions</li>
+<li>Frontend and backend integration</li>
+<li>AI-assisted learning workflow</li>
+</ul>
 
-**Technologies**
+<strong>Technologies</strong>
 
 `Next.js` `React` `Node.js` `Express` `TypeScript` `REST APIs`
 
-[![View Project](https://img.shields.io/badge/VIEW%20PROJECT-9D174D?style=for-the-badge&logo=github)](https://github.com/YugPatel710/Quality_Educatioin)
+<br/>
+
+<a href="https://github.com/YugPatel710/Quality_Educatioin">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="View Quality Education"/>
+</a>
 
 </td>
 </tr>
@@ -248,26 +274,26 @@ GSFC University, Vadodara, Gujarat
 
 <div align="center">
 
-<a href="https://github.com/YugPatel710">
-  <img src="https://img.shields.io/badge/GitHub-YugPatel710-242938?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/YugPatel710?tab=overview">
+<img src="https://img.shields.io/badge/VIEW%20CONTRIBUTION%20ACTIVITY-164E63?style=for-the-badge&logo=github&logoColor=white" alt="View contribution activity"/>
 </a>
 
 <a href="https://github.com/YugPatel710?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore-My%20Repositories-6D5DFB?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
 </a>
 
 <a href="https://github.com/YugPatel710?tab=stars">
-  <img src="https://img.shields.io/badge/Explore-Starred%20Projects-E3A008?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/STARRED%20PROJECTS-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Starred projects"/>
 </a>
 
 <br/><br/>
 
-**Building consistently. Learning continuously. Improving through projects.**
+<strong>Building consistently. Learning continuously. Improving through projects.</strong>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/YugPatel710">
-  View my repositories, contributions, and development activity on GitHub →
+View my GitHub profile and development activity →
 </a>
 
 </div>
@@ -280,20 +306,22 @@ GSFC University, Vadodara, Gujarat
 
 I'm interested in building practical software, exploring AI applications, and collaborating on engineering projects.
 
-<br/>
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/yug-patel-056558317/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
 </a>
 
 <a href="https://github.com/YugPatel710">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-312E81?style=for-the-badge&logo=github&logoColor=C4B5FD"/>
+<img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/>
 </a>
 
 <br/><br/>
 
-**Building useful software through thoughtful engineering and AI.**
+<strong>Building useful software through thoughtful engineering and AI.</strong>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:4C1D95,100:BE185D&height=130&section=footer" width="100%"/>
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:334155,100:0E7490&height=120&section=footer" width="100%" alt="Profile footer"/>
 
 </div>
