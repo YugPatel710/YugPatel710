@@ -6,19 +6,17 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=C4B5FD&center=true&vCenter=true&width=780&lines=Building+AI-Powered+Applications;Exploring+RAG+%26+LLM+Workflows;Developing+Full-Stack+Solutions;Working+with+Computer+Vision+%26+OCR;Turning+Ideas+Into+Practical+Software" alt="Animated developer introduction"/>
 
-<br/><br/>
-
+<br/>
 <a href="https://github.com/YugPatel710">
   <img src="https://img.shields.io/badge/GitHub-YugPatel710-312E81?style=for-the-badge&logo=github&logoColor=E9D5FF" alt="GitHub"/>
 </a>
-
 <a href="https://www.linkedin.com/in/yug-patel-056558317/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <img src="https://img.shields.io/badge/Location-Vadodara%2C%20India-9D174D?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
 
-<br/><br/>
+<br/>
 
 <img src="https://img.shields.io/badge/AI%20APPLICATIONS-312E81?style=flat-square"/>
 <img src="https://img.shields.io/badge/FULL%20STACK-6D28D9?style=flat-square"/>
@@ -246,21 +244,31 @@ GSFC University, Vadodara, Gujarat
 
 ---
 
-## 📊 GitHub Activity & Statistics
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YugPatel710&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=86400" />
+<a href="https://github.com/YugPatel710">
+  <img src="https://img.shields.io/badge/GitHub-YugPatel710-242938?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YugPatel710&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" />
+<a href="https://github.com/YugPatel710?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-My%20Repositories-6D5DFB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://github.com/YugPatel710?tab=stars">
+  <img src="https://img.shields.io/badge/Explore-Starred%20Projects-E3A008?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=YugPatel710&theme=tokyonight&hide_border=true" />
+**Building consistently. Learning continuously. Improving through projects.**
 
-<br/><br/>
+<br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YugPatel710&theme=tokyo-night&hide_border=true&area=true" />
+<a href="https://github.com/YugPatel710">
+  View my repositories, contributions, and development activity on GitHub →
+</a>
 
 </div>
 
