@@ -250,11 +250,19 @@ GSFC University, Vadodara, Gujarat
 
 <div align="center">
 
-<img src="./github-metrics.svg" alt="Yug Patel's automatically generated GitHub metrics" width="100%"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YugPatel710&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=86400" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YugPatel710&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=YugPatel710&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YugPatel710&theme=tokyo-night&hide_border=true&area=true" />
 
 </div>
-
-<sub>Metrics are generated and refreshed automatically using the GitHub Actions workflow in `.github/workflows/metrics.yml`.</sub>
 
 ---
 
